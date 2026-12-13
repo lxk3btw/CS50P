@@ -1,0 +1,12 @@
+
+"PIP INSTALLABLE LIBRARIES USED:"
+
+"pip install tabulate"
+"pip install cowsay"
+
+
+"PYTHON LIBRARIES USED:"
+
+"sys"
+"csv"
+"unittest.mock"
